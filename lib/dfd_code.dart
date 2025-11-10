@@ -19,6 +19,10 @@ void numeroMayor(double v1, double v2, double v3) {
   }
 }
 
+void nuevaFuncionalidad() {
+  print("Nueva funcoonalidad");
+}
+
 void dividir(int uno, int dos) {
   if (dos == 0) {
     print('No se puede dividir entre 0');
